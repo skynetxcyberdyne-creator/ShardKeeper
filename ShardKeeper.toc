@@ -1,0 +1,6 @@
+## Interface: 11801
+## Title: ShardKeeper
+## Notes: Keeps your Soul Shards capped at a number you choose.
+## Author: Travis
+## SavedVariablesPerCharacter: SHARDKEEPER_MAX
+ShardKeeper.lua
