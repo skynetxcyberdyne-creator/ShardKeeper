@@ -48,7 +48,7 @@ You should end up with:
 
 |Command|Effect|
 |-|-|
-|/sk <number>|Set the cap to (any number; saved per character)|
+|/sk (number) |Set the cap to (any number; saved per character)|
 |/sk|Show your current cap|
 
 The default cap is 10. After that, it trims automatically whenever your shard count goes over.
